@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vhdl-quartus-lint"
+version = "0.1.0"
+description = "Zero-dependency pre-compile VHDL static linter for Quartus II 13.0sp1 (Cyclone II / Terasic DE1)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[project.scripts]
+vhdl-lint = "vhdl_quartus_lint.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["vhdl_quartus_lint*"]
